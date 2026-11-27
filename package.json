@@ -4,7 +4,7 @@
   "description": "CLI crawler for Device Info HW database and uploads (https://www.deviceinfohw.ru/devices/)",
   "type": "module",
   "bin": {
-    "device-info-hw": "./dist/cli.js"
+    "device-info-hw": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
