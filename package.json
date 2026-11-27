@@ -1,0 +1,50 @@
+{
+  "name": "device-info-hw",
+  "version": "0.1.0",
+  "description": "CLI crawler for Device Info HW database and uploads (https://www.deviceinfohw.ru/devices/)",
+  "type": "module",
+  "bin": {
+    "device-info-hw": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "i18n"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "deviceinfohw",
+    "android",
+    "hardware",
+    "crawler",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "biome check --write . && tsc --noEmit && vitest run",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "node-html-parser": "^9.0.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^22.15.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
